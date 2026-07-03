@@ -1,5 +1,1 @@
-# app-ads.txt — MetaMoni / metachoir
-# AdMob 계정 등록 후, 아래 pub 번호를 실제 게시자 ID로 교체하세요.
-# 실제 ID = AdMob 앱 ID(ca-app-pub-XXXXXXXXXXXXXXXX~ZZZZ)에서 "ca-app-" 뒤 ~ 앞의 "pub-..." 부분.
-# 인증 기관 ID(f08c47fec0942fa0)는 Google AdMob 고정값이라 그대로 둡니다.
-google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+google.com, pub-9344475434438904, DIRECT, f08c47fec0942fa0
